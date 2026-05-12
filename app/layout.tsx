@@ -14,7 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Token Lab Playground",
-  description: "Compare model outputs and inspect tokens in real-time.",
+  description:
+    "Compare model outputs across temperatures, inspect tokens, and view usage metrics.",
 };
 
 export default function RootLayout({
@@ -27,7 +28,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-zinc-950 text-zinc-100 font-sans flex flex-col">
+      <body className="flex min-h-screen flex-col bg-zinc-950 font-sans text-zinc-100 antialiased">
         {children}
       </body>
     </html>
